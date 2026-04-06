@@ -48,7 +48,7 @@ body {
     font-size: 12px;
 }
 
-/* Header — НЕ ЧІПАВ */
+
 .header {
     width: 100%;
     height: 100vh;
@@ -95,7 +95,7 @@ body {
     text-shadow: 2px 4px 15px rgba(0, 0, 0, 0.7);
 }
 
-/* Без flex */
+
 .category-buttons {
     text-align: center;
     margin-bottom: 40px;
@@ -105,7 +105,7 @@ body {
     margin: 5px;
 }
 
-/* Grid для товарів */
+
 .products {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -147,7 +147,7 @@ body {
     display: inline-block;
 }
 
-/* Sections Backgrounds */
+
 .discount,
 .about,
 .footer {
@@ -175,7 +175,7 @@ body {
     object-fit: cover;
 }
 
-/* Footer — НЕ ЧІПАВ */
+
 .footer {
     background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
         url('../../images/maybe back.png');

@@ -36,7 +36,6 @@ body {
     border: none;
     padding: 12px 25px;
     cursor: pointer;
-    transition: all 0.3s ease;
     text-align: center;
     border-radius: 20px;
     font-weight: bold;
@@ -49,13 +48,7 @@ body {
     font-size: 12px;
 }
 
-.btn:hover {
-    background: #a64d3d;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(139, 58, 43, 0.4);
-}
-
-/* Header & Nav */
+/* Header — НЕ ЧІПАВ */
 .header {
     width: 100%;
     height: 100vh;
@@ -85,28 +78,6 @@ body {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
-}
-
-.nav-menu a:hover {
-    color: #8b3a2b;
-}
-
-/* Burger Menu Styles */
-.burger {
-    display: none;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-    z-index: 1001;
-}
-
-.burger span {
-    display: block;
-    width: 30px;
-    height: 3px;
-    background: white;
-    transition: 0.3s;
 }
 
 .hero {
@@ -124,11 +95,14 @@ body {
     text-shadow: 2px 4px 15px rgba(0, 0, 0, 0.7);
 }
 
+/* Без flex */
 .category-buttons {
-    display: flex;
-    justify-content: center;
+    text-align: center;
     margin-bottom: 40px;
-    gap: 15px;
+}
+
+.category-buttons .btn {
+    margin: 5px;
 }
 
 /* Grid для товарів */
@@ -143,47 +117,34 @@ body {
     border: 1px solid #333;
     border-radius: 15px;
     overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: all 0.4s ease;
-}
-
-.card:hover {
-    transform: translateY(-10px);
-    border-color: #8b3a2b;
 }
 
 .card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
-    order: 2;
 }
 
 .card-info {
     padding: 25px;
-    display: flex;
-    flex-direction: column;
     text-align: center;
 }
 
 .card-info p {
-    order: 1;
     font-size: 18px;
     margin-bottom: 15px;
 }
 
 .card-info span {
-    order: 3;
     font-size: 20px;
     color: #8b3a2b;
     font-weight: bold;
     margin: 10px 0;
+    display: block;
 }
 
 .card .btn {
-    order: 4;
-    align-self: center;
+    display: inline-block;
 }
 
 /* Sections Backgrounds */
@@ -212,9 +173,9 @@ body {
     height: 300px;
     border-radius: 15px;
     object-fit: cover;
-    transition: 0.4s;
 }
 
+/* Footer — НЕ ЧІПАВ */
 .footer {
     background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
         url('../../images/maybe back.png');
@@ -227,7 +188,6 @@ body {
     text-align: left;
 }
 
-/* Адаптивність (оновлено) */
 @media (max-width: 992px) {
 
     .products,
@@ -241,40 +201,6 @@ body {
 }
 
 @media (max-width: 768px) {
-    .burger {
-        display: flex;
-    }
-
-    .nav-menu {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        width: 70%;
-        height: 100vh;
-        background: #1a1a1a;
-        flex-direction: column;
-        justify-content: center;
-        transition: 0.5s;
-        z-index: 1000;
-        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
-    }
-
-    .nav-menu.active {
-        right: 0;
-    }
-
-    .burger.active span:nth-child(1) {
-        transform: translateY(8px) rotate(45deg);
-    }
-
-    .burger.active span:nth-child(2) {
-        opacity: 0;
-    }
-
-    .burger.active span:nth-child(3) {
-        transform: translateY(-8px) rotate(-45deg);
-    }
-
     .nav {
         padding: 15px 0;
     }
